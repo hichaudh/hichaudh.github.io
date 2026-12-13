@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Even Keel Privacy Policy</title><link rel="stylesheet" href="/style.css"></head>
 <body><main>
 <h1>Even Keel privacy policy</h1>
-<p class="date">Effective 3 December 2026</p>
+<p class="date">Effective 12 December 2026</p>
 
 <p><strong>The short version.</strong> Even Keel has no accounts and no server. What you log stays on your iPhone. Even Keel doesn't track you, show ads, use analytics, or sell or share data for marketing. A few features go online to look things up; each is listed below with exactly what it sends.</p>
 
@@ -14,12 +14,12 @@
 </ul>
 
 <h2>Apple Health</h2>
-<p>If you allow it, Even Keel reads from Apple Health: steps; workouts, with heart rate and active energy during them; weight; body fat and lean body mass; if you choose "I use a wheelchair", wheelchair pushes and exercise minutes; and, only if you choose Apple Health as your food source, the food energy, protein, carbohydrates, fat, saturated fat and fibre that other apps log. Even Keel never writes to Apple Health. Health data is never used for advertising or marketing and is never sold. It only leaves your iPhone as described under "AI features", and only after you agree.</p>
+<p>If you allow it, Even Keel reads from Apple Health: steps; workouts, with heart rate and active energy during them; weight; body fat and lean body mass; if you choose "I use a wheelchair", wheelchair pushes and exercise minutes; and, only if you choose Apple Health as your food source, the food energy, protein, carbohydrates, fat, saturated fat and fibre that other apps log. Even Keel never writes to Apple Health. Health data is never used for advertising or marketing and is never sold. Even Keel doesn't send it anywhere. (Versions from before 12 December 2026 could, if you added your own AI key and agreed: see "Earlier versions".)</p>
 
 <h2>Camera, photos and location</h2>
 <ul>
 <li><strong>Camera:</strong> to scan barcodes and photograph nutrition labels. Label photos are read on your iPhone and not sent anywhere.</li>
-<li><strong>Food photos:</strong> sent only if you use an AI photo estimate or a home-cooked dish draft, and only after you agree (see below).</li>
+<li><strong>Food photos:</strong> if you use "Spot the foods", Apple Intelligence reads the photo on your iPhone. The photo isn't sent anywhere.</li>
 <li><strong>Location:</strong> Ramadan mode asks for your approximate location once to work out suhoor and iftar times on your iPhone. It is not sent anywhere.</li>
 </ul>
 
@@ -27,27 +27,22 @@
 <table>
 <thead><tr><th>Service</th><th>When</th><th>What it receives</th></tr></thead>
 <tbody>
-<tr><td>Open Food Facts (non-profit, France)</td><td>Scanning a barcode, searching packaged foods</td><td>The barcode or your search words</td></tr>
-<tr><td>USDA FoodData Central (US government)</td><td>Searching branded foods</td><td>Your search words and an API key (Even Keel's, or yours if you add one)</td></tr>
-<tr><td>Anthropic (US), optional</td><td>Only if you add your own Anthropic API key and use an AI feature</td><td>See "AI features"</td></tr>
+<tr><td>Open Food Facts (non-profit, France)</td><td>Scanning a barcode, searching packaged foods</td><td>The barcode or your search words, including a meal you type in Search</td></tr>
+<tr><td>USDA FoodData Central (US government)</td><td>Searching branded foods</td><td>Your search words, including a meal you type in Search, and an API key (Even Keel's, or yours if you add one)</td></tr>
 </tbody></table>
 <p>"Watch a demo" on an exercise opens a YouTube search for that exercise in Safari or the YouTube app, only when you tap it. YouTube (Google, US) then gets the exercise name and whatever Safari or the YouTube app sends, under Google's own policy. Nothing loads before the tap.</p>
-<p>As with any internet request, each service also sees your network's IP address. None receives your name or email from Even Keel. The USDA and Anthropic requests carry an API key: Even Keel's own for USDA unless you add yours, and always your own for Anthropic, which links those requests to your Anthropic account.</p>
+<p>As with any internet request, each service also sees your network's IP address. None receives your name or email from Even Keel. USDA requests carry an API key: Even Keel's own unless you add yours.</p>
 
 <h2>AI features</h2>
-<p>AI is optional and off until you add your own Anthropic API key. The key is kept in your iPhone's Keychain. Requests go straight from your iPhone to Anthropic under your own Anthropic account, and are handled under <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a> and terms. The developer never receives them. Photo estimates and home-cooked dish drafts each ask "Share with Claude?" before their first send and say what goes. Even Keel remembers each answer on your iPhone, and you can withdraw it in Settings → AI &amp; data sources → Shared with Claude. (Claude is Anthropic's AI.) What each feature sends:</p>
-<ul>
-<li><strong>Check-in reads:</strong> exactly the text Even Keel shows you before asking: your sex, age, height, activity level, training experience, goal and pace; the numbers from this check-in and the one before (trend weight and its change, weigh-in count, average intake and protein against targets, steps and cardio minutes (if you use a wheelchair, weekly activity minutes and no steps), waist and tape body fat, hunger and energy, any check-in notes, and Even Keel's own read); during a planned break, the date it ends; and, during Ramadan mode, the names of your tracked lifts and whether each has held. Even Keel asks first, and you can turn this off in Settings → AI &amp; data sources → AI check-in reads.</li>
-<li><strong>Photo estimate:</strong> the food photo, any note you add, and whether it's a home-cooked plate.</li>
-<li><strong>Home-cooked dishes:</strong> the dish words you type, and the photo if you add one.</li>
-<li><strong>Describe it and "Ask when Even Keel can't find it":</strong> the meal you type (to split it into foods, when your iPhone can't do that itself), and the food names or photo for foods the databases don't know; never your weight, goals or health data. Off until you turn it on and confirm.</li>
-</ul>
-<p>Some text is written by Apple Intelligence on your iPhone; that never leaves your iPhone.</p>
+<p>AI is optional and runs on your iPhone with Apple Intelligence, where it is available. It can split a meal you type into foods, spot the foods in a photo, and word short summaries. Your photos, check-ins, weight and health data are not sent to any AI service. The names of foods it finds may be looked up in the food databases listed above. There is no AI account or key to add, and everything else works without AI.</p>
 <p><strong>Share for AI review:</strong> you can share a summary of your data yourself, with any app you choose, from Settings. Even Keel sends nothing when you do.</p>
 
 <h2>Third parties, keeping and deleting</h2>
-<p>Even Keel contains no analytics, advertising or other third-party code. The only services that receive anything are the three listed above, and only when you use that feature. Open Food Facts and USDA receive a barcode or search words, never health data or anything that names you. Anthropic receives AI requests under your own Anthropic account and handles them under its own privacy policy and commercial terms, which protect your data at least as well as this policy does. You choose whether to send anything to Anthropic, and Even Keel tells you exactly what before each kind of send.</p>
-<p>Even Keel keeps your data on your iPhone until you delete it or delete the app. The developer never holds a copy, so there is nothing for the developer to delete. Anthropic keeps API requests for the period its own policy sets; to ask Anthropic to delete them, use the contact in <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
+<p>Even Keel contains no analytics, advertising or other third-party code. The only services that receive anything are the two listed above, and only when you use that feature. Open Food Facts and USDA receive a barcode or search words, never health data or anything that names you.</p>
+<p>Even Keel keeps your data on your iPhone until you delete it or delete the app. The developer never holds a copy, so there is nothing for the developer to delete.</p>
+
+<h2>Earlier versions</h2>
+<p>Versions from before 12 December 2026 let you add your own Anthropic API key for photo estimates, home-cooked dish drafts, AI check-in reads and looking up foods the databases didn't know. Each sent what it showed you to Anthropic, under your own Anthropic account, only after you agreed. Those requests are covered by <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>; ask Anthropic to delete them. Later versions don't offer this and never read a key you saved. It stays in your iPhone's Keychain unless you removed it in the earlier version (Settings → AI &amp; data sources → Advanced); you can also cancel the key with Anthropic.</p>
 
 <h2>Feedback</h2>
 <p>"Send feedback" and "Report this" open an email in the Mail app. If Mail can't open, Even Keel shows the address with a Copy button instead. Nothing is sent unless you send it. It includes the app and iOS version, the iPhone model and, for a problem report, the kind of error; never your food, weights or health data.</p>
@@ -55,8 +50,6 @@
 <h2>Your choices</h2>
 <ul>
 <li><strong>See and keep your data:</strong> Settings → Export my data.</li>
-<li><strong>Stop sharing one AI feature:</strong> turn it off in Settings → AI &amp; data sources → Shared with Claude, or turn off AI check-in reads there.</li>
-<li><strong>Stop AI:</strong> remove the key in Settings → AI &amp; data sources → Advanced.</li>
 <li><strong>Stop Health access:</strong> the Settings app → Health → Data Access &amp; Devices → Even Keel.</li>
 <li><strong>Delete everything:</strong> delete the Even Keel app. Because there is no server, nothing remains with the developer.</li>
 </ul>
