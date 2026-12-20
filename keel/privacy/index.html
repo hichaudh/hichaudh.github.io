@@ -1,20 +1,21 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Even Keel Privacy Policy</title><link rel="stylesheet" href="/style.css"></head>
 <body><main>
 <h1>Even Keel privacy policy</h1>
-<p class="date">Effective 12 December 2026</p>
+<p class="date">Effective 20 December 2026 · Even Keel 1.1</p>
 
-<p><strong>The short version.</strong> Even Keel has no accounts and no server. What you log stays on your iPhone. Even Keel doesn't track you, show ads, use analytics, or sell or share data for marketing. A few features go online to look things up; each is listed below with exactly what it sends.</p>
+<p>Even Keel keeps your log on your iPhone. It has no account system or server of its own. Your device backups can include your log. You choose whether to export or share it. Even Keel has no ads or analytics and doesn’t track you or sell your data.</p>
 
 <h2>What Even Keel keeps on your iPhone</h2>
-<p>Your food log, weigh-ins and body measurements, workouts, goals, plans and settings. They are stored in Even Keel's own storage on your iPhone (and in a small file its widgets read). Like any app's data, they are part of your iPhone's backups (iCloud or your computer), held under your Apple Account. The developer never receives them.</p>
+<p>Even Keel stores your food log, measurements, workouts, goals, plans and settings on your iPhone. Widgets use a local snapshot. Even Keel doesn’t sync your log through iCloud or send it to the developer.</p>
+<p><strong>Device backups.</strong> If you back up your iPhone to iCloud or a computer, the backup may include Even Keel’s main database. This includes both manual entries and saved Apple Health figures such as imported weight, body composition, step and food averages, and workout heart rate and energy. It can also include a personal USDA key. You can <a href="https://support.apple.com/en-ca/108922">manage iCloud backups</a> in your Apple Account settings. Turning off backup for Even Keel can prevent recovery of your history from iCloud.</p>
 <ul>
 <li><strong>Apple Health food cache:</strong> if you choose Apple Health as your food source, Even Keel keeps a copy of what it reads from Health to show it quickly. It is left out of backups and rebuilds from Health.</li>
-<li><strong>Before a restore:</strong> restoring from an Even Keel file first saves a copy of your current data in Files → Even Keel → "Before restore …". Only the newest copy is kept. It is a full copy, including a USDA key if you typed one.</li>
+<li><strong>Before a restore:</strong> Even Keel saves an unencrypted export in Files under Even Keel in a “Before restore …” folder. New exports leave out your USDA key. A separate internal database copy can include it. Earlier versions may have left sensitive files in Files. Review them before sharing. The app marks the pre-restore copies and widget snapshot for exclusion from device backups.</li>
 <li><strong>No exercise photos:</strong> Even Keel's exercise drawings are built into the app. It no longer stores photos of your own, and deleted any it had when it updated.</li>
 </ul>
 
 <h2>Apple Health</h2>
-<p>If you allow it, Even Keel reads from Apple Health: steps; workouts, with heart rate and active energy during them; weight; body fat and lean body mass; if you choose "I use a wheelchair", wheelchair pushes and exercise minutes; and, only if you choose Apple Health as your food source, the food energy, protein, carbohydrates, fat, saturated fat and fibre that other apps log. Even Keel never writes to Apple Health. Health data is never used for advertising or marketing and is never sold. Even Keel doesn't send it anywhere. (Versions from before 12 December 2026 could, if you added your own AI key and agreed: see "Earlier versions".)</p>
+<p>If you allow it, Even Keel reads from Apple Health: steps; workouts, with heart rate and active energy during them; weight; body fat and lean body mass; if you choose "I use a wheelchair", wheelchair pushes and exercise minutes; and, only if you choose Apple Health as your food source, the food energy, protein, carbohydrates, fat, saturated fat and fibre that other apps log. Even Keel never writes to Apple Health. Health data is never used for advertising or marketing and is never sold. You can include Health figures in a file you choose to share, as explained below. (Versions from before 12 December 2026 could, if you added your own AI key and agreed: see "Earlier versions".)</p>
 
 <h2>Camera, photos and location</h2>
 <ul>
@@ -28,30 +29,36 @@
 <thead><tr><th>Service</th><th>When</th><th>What it receives</th></tr></thead>
 <tbody>
 <tr><td>Open Food Facts (non-profit, France)</td><td>Scanning a barcode, searching packaged foods</td><td>The barcode or your search words, including a meal you type in Search</td></tr>
-<tr><td>USDA FoodData Central (US government)</td><td>Searching branded foods</td><td>Your search words, including a meal you type in Search, and an API key (Even Keel's, or yours if you add one)</td></tr>
+<tr><td>USDA FoodData Central (US government)</td><td>Searching branded foods or checking a barcode when Open Food Facts has no match</td><td>The barcode or your search words, including a meal you type in Search, and an API key (Even Keel's, or yours if you add one)</td></tr>
 </tbody></table>
 <p>"Watch a demo" on an exercise opens a YouTube search for that exercise in Safari or the YouTube app, only when you tap it. YouTube (Google, US) then gets the exercise name and whatever Safari or the YouTube app sends, under Google's own policy. Nothing loads before the tap.</p>
-<p>As with any internet request, each service also sees your network's IP address. None receives your name or email from Even Keel. USDA requests carry an API key: Even Keel's own unless you add yours.</p>
+<p>These services can see your IP address. Even Keel identifies itself to Open Food Facts with the app’s name, version and developer contact. A personal USDA API key may link lookups to its registrant. Keep private details out of search text. See the <a href="https://world.openfoodfacts.org/privacy">Open Food Facts privacy policy</a> and <a href="https://www.usda.gov/privacy-policy">USDA privacy policy</a> for their practices.</p>
+<p>Apple processes optional tips through the App Store. Even Keel saves a thank-you preference on your phone. The developer receives no payment card details from the app.</p>
 
 <h2>AI features</h2>
-<p>AI is optional and runs on your iPhone with Apple Intelligence, where it is available. It can split a meal you type into foods, spot the foods in a photo, and word short summaries. Your photos, check-ins, weight and health data are not sent to any AI service. The names of foods it finds may be looked up in the food databases listed above. There is no AI account or key to add, and everything else works without AI.</p>
-<p><strong>Share for AI review:</strong> you can share a summary of your data yourself, with any app you choose, from Settings. Even Keel sends nothing when you do.</p>
+<p>AI is optional and runs on your iPhone with Apple Intelligence, where it is available. It can split a meal you type into foods, spot the foods in a photo, and word short summaries. The built-in AI features do not upload your photos, check-ins, weight or health data to an AI service. The names of foods it finds may be looked up in the food databases listed above. There is no AI account or key to add, and everything else works without AI.</p>
+<h2>Exporting and sharing your data</h2>
+<p>In Settings → Your data, you can open the iPhone share sheet with either of these files. You choose whether to save or send it and where it goes. Both can contain sensitive information from Apple Health. Review the file before sharing. Once you share or save a copy, the recipient’s or storage provider’s privacy and retention policies apply.</p>
+<ul>
+<li><strong>Share for AI review</strong> creates a plain-text summary. It may include age, sex, height, goals, workouts, up to 28 days of weigh-ins, steps and food totals, and figures from your last two check-ins. It leaves out free-text notes. You can choose an AI service yourself.</li>
+<li><strong>Export my data</strong> creates an unencrypted backup containing your profile, logs, training, check-ins and notes. It may include imported weight, body composition and workout figures. It leaves out your USDA key, some settings and the daily Apple Health food cache.</li>
+</ul>
 
 <h2>Third parties, keeping and deleting</h2>
-<p>Even Keel contains no analytics, advertising or other third-party code. The only services that receive anything are the two listed above, and only when you use that feature. Open Food Facts and USDA receive a barcode or search words, never health data or anything that names you.</p>
-<p>Even Keel keeps your data on your iPhone until you delete it or delete the app. The developer never holds a copy, so there is nothing for the developer to delete.</p>
+<p>Deleting the app removes its local data. It does not erase Apple Health records, device backups, copies saved elsewhere, sent emails or information held by recipients. Manage those separately with the relevant service. Removing Health access stops future reads and leaves previously saved figures in your log.</p>
+
 
 <h2>Earlier versions</h2>
 <p>Versions from before 12 December 2026 let you add your own Anthropic API key for photo estimates, home-cooked dish drafts, AI check-in reads and looking up foods the databases didn't know. Each sent what it showed you to Anthropic, under your own Anthropic account, only after you agreed. Those requests are covered by <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>; ask Anthropic to delete them. Later versions don't offer this and never read a key you saved. It stays in your iPhone's Keychain unless you removed it in the earlier version (Settings → AI &amp; data sources → Advanced); you can also cancel the key with Anthropic.</p>
 
 <h2>Feedback</h2>
-<p>"Send feedback" and "Report this" open an email in the Mail app. If Mail can't open, Even Keel shows the address with a Copy button instead. Nothing is sent unless you send it. It includes the app and iOS version, the iPhone model and, for a problem report, the kind of error; never your food, weights or health data.</p>
+<p>“Send feedback” and “Report this” prepare an email with your app version, iOS version, iPhone model and, for a problem report, the kind of error. The app does not attach your log. If you send the email, the developer receives your email address, message and anything you add, and uses them to provide support. Avoid sending health information. Contact the address below to request access, correction or deletion of correspondence.</p>
 
 <h2>Your choices</h2>
 <ul>
-<li><strong>See and keep your data:</strong> Settings → Export my data.</li>
+<li><strong>See and keep your data:</strong> Settings → Your data → Export my data.</li>
 <li><strong>Stop Health access:</strong> the Settings app → Health → Data Access &amp; Devices → Even Keel.</li>
-<li><strong>Delete everything:</strong> delete the Even Keel app. Because there is no server, nothing remains with the developer.</li>
+<li><strong>Remove local data:</strong> delete the Even Keel app. Manage other copies separately as described above.</li>
 </ul>
 
 <h2>Age</h2>
